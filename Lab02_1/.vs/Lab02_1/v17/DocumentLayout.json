@@ -1,14 +1,42 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\Coding\\C\u002B\u002B\\CG-Source_Codes\\Lab02_1\\",
+  "WorkspaceRootPath": "C:\\Users\\YochiBitz\\Downloads\\CG-Source_Codes\\Lab02_1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8D36998F-9288-4D16-9600-F6885695D63E}|Lab02_1\\Lab02_1.vcxproj|D:\\Coding\\C\u002B\u002B\\CG-Source_Codes\\Lab02_1\\Lab02_1\\Lab02_1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{491BF6D1-9294-4F76-98C0-E09F7EB97CB2}|Lab2_3\\Lab2_3.vcxproj|C:\\Users\\YochiBitz\\Downloads\\CG-Source_Codes\\Lab02_1\\Lab2_3\\Lab2_3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{491BF6D1-9294-4F76-98C0-E09F7EB97CB2}|Lab2_3\\Lab2_3.vcxproj|solutionrelative:Lab2_3\\Lab2_3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{372717F1-CDE1-4D02-A142-BD2F6C122334}|Lab2_2\\Lab2_2.vcxproj|C:\\Users\\YochiBitz\\Downloads\\CG-Source_Codes\\Lab02_1\\Lab2_2\\Lab2_2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{372717F1-CDE1-4D02-A142-BD2F6C122334}|Lab2_2\\Lab2_2.vcxproj|solutionrelative:Lab2_2\\Lab2_2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7E9B5D8-FEF7-4EE9-ACC3-67EC434E17B9}|Lab2_6-2\\Lab2_6-2.vcxproj|C:\\Users\\YochiBitz\\Downloads\\CG-Source_Codes\\Lab02_1\\Lab2_6-2\\Lab2_6-2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C7E9B5D8-FEF7-4EE9-ACC3-67EC434E17B9}|Lab2_6-2\\Lab2_6-2.vcxproj|solutionrelative:Lab2_6-2\\Lab2_6-2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09082AF7-8489-45F4-B97B-F275F6C36EE8}|Lab2_6-1\\Lab2_6-1.vcxproj|C:\\Users\\YochiBitz\\Downloads\\CG-Source_Codes\\Lab02_1\\Lab2_6-1\\Lab2_6-1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{09082AF7-8489-45F4-B97B-F275F6C36EE8}|Lab2_6-1\\Lab2_6-1.vcxproj|solutionrelative:Lab2_6-1\\Lab2_6-1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C5766B5-BAA6-47AE-B194-8176ED27D3EC}|Lab2_6-1-3\\Lab2_6-1-3.vcxproj|C:\\Users\\YochiBitz\\Downloads\\CG-Source_Codes\\Lab02_1\\Lab2_6-1-3\\Lab2_6-1-3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4C5766B5-BAA6-47AE-B194-8176ED27D3EC}|Lab2_6-1-3\\Lab2_6-1-3.vcxproj|solutionrelative:Lab2_6-1-3\\Lab2_6-1-3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C274DD4C-7D26-4662-BCAD-5F9B732B35E7}|Lab2_6-1-2\\Lab2_6-1-2.vcxproj|C:\\Users\\YochiBitz\\Downloads\\CG-Source_Codes\\Lab02_1\\Lab2_6-1-2\\Lab2_6-1-2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C274DD4C-7D26-4662-BCAD-5F9B732B35E7}|Lab2_6-1-2\\Lab2_6-1-2.vcxproj|solutionrelative:Lab2_6-1-2\\Lab2_6-1-2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10851DB7-3A17-4AB5-8F40-69605C8A4DD9}|Lab2_5\\Lab2_5.vcxproj|C:\\Users\\YochiBitz\\Downloads\\CG-Source_Codes\\Lab02_1\\Lab2_5\\Lab2_5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10851DB7-3A17-4AB5-8F40-69605C8A4DD9}|Lab2_5\\Lab2_5.vcxproj|solutionrelative:Lab2_5\\Lab2_5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D36998F-9288-4D16-9600-F6885695D63E}|Lab02_1\\Lab02_1.vcxproj|C:\\Users\\YochiBitz\\Downloads\\CG-Source_Codes\\Lab02_1\\Lab02_1\\Lab02_1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{8D36998F-9288-4D16-9600-F6885695D63E}|Lab02_1\\Lab02_1.vcxproj|solutionrelative:Lab02_1\\Lab02_1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{10851DB7-3A17-4AB5-8F40-69605C8A4DD9}|Lab2_5\\Lab2_5.vcxproj|D:\\Coding\\C\u002B\u002B\\CG-Source_Codes\\Lab02_1\\Lab2_5\\Lab2_5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{10851DB7-3A17-4AB5-8F40-69605C8A4DD9}|Lab2_5\\Lab2_5.vcxproj|solutionrelative:Lab2_5\\Lab2_5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{A1F5560A-20FF-42C3-8A6B-E7E2B56A4E6B}|Lab2_4\\Lab2_4.vcxproj|C:\\Users\\YochiBitz\\Downloads\\CG-Source_Codes\\Lab02_1\\Lab2_4\\Lab2_4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A1F5560A-20FF-42C3-8A6B-E7E2B56A4E6B}|Lab2_4\\Lab2_4.vcxproj|solutionrelative:Lab2_4\\Lab2_4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,30 +46,121 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Lab2_6-1-3.cpp",
+              "DocumentMoniker": "C:\\Users\\YochiBitz\\Downloads\\CG-Source_Codes\\Lab02_1\\Lab2_6-1-3\\Lab2_6-1-3.cpp",
+              "RelativeDocumentMoniker": "Lab2_6-1-3\\Lab2_6-1-3.cpp",
+              "ToolTip": "C:\\Users\\YochiBitz\\Downloads\\CG-Source_Codes\\Lab02_1\\Lab2_6-1-3\\Lab2_6-1-3.cpp",
+              "RelativeToolTip": "Lab2_6-1-3\\Lab2_6-1-3.cpp",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAqwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-03T07:30:01.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Lab2_6-1-2.cpp",
+              "DocumentMoniker": "C:\\Users\\YochiBitz\\Downloads\\CG-Source_Codes\\Lab02_1\\Lab2_6-1-2\\Lab2_6-1-2.cpp",
+              "RelativeDocumentMoniker": "Lab2_6-1-2\\Lab2_6-1-2.cpp",
+              "ToolTip": "C:\\Users\\YochiBitz\\Downloads\\CG-Source_Codes\\Lab02_1\\Lab2_6-1-2\\Lab2_6-1-2.cpp",
+              "RelativeToolTip": "Lab2_6-1-2\\Lab2_6-1-2.cpp",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAqwBkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-03T07:29:50.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Lab2_6-2.cpp",
+              "DocumentMoniker": "C:\\Users\\YochiBitz\\Downloads\\CG-Source_Codes\\Lab02_1\\Lab2_6-2\\Lab2_6-2.cpp",
+              "RelativeDocumentMoniker": "Lab2_6-2\\Lab2_6-2.cpp",
+              "ToolTip": "C:\\Users\\YochiBitz\\Downloads\\CG-Source_Codes\\Lab02_1\\Lab2_6-2\\Lab2_6-2.cpp",
+              "RelativeToolTip": "Lab2_6-2\\Lab2_6-2.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-03T06:29:53.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Lab2_2.cpp",
+              "DocumentMoniker": "C:\\Users\\YochiBitz\\Downloads\\CG-Source_Codes\\Lab02_1\\Lab2_2\\Lab2_2.cpp",
+              "RelativeDocumentMoniker": "Lab2_2\\Lab2_2.cpp",
+              "ToolTip": "C:\\Users\\YochiBitz\\Downloads\\CG-Source_Codes\\Lab02_1\\Lab2_2\\Lab2_2.cpp",
+              "RelativeToolTip": "Lab2_2\\Lab2_2.cpp",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-03T06:12:03.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Lab2_3.cpp",
+              "DocumentMoniker": "C:\\Users\\YochiBitz\\Downloads\\CG-Source_Codes\\Lab02_1\\Lab2_3\\Lab2_3.cpp",
+              "RelativeDocumentMoniker": "Lab2_3\\Lab2_3.cpp",
+              "ToolTip": "C:\\Users\\YochiBitz\\Downloads\\CG-Source_Codes\\Lab02_1\\Lab2_3\\Lab2_3.cpp",
+              "RelativeToolTip": "Lab2_3\\Lab2_3.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-03T06:12:20.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Lab2_6-1.cpp",
+              "DocumentMoniker": "C:\\Users\\YochiBitz\\Downloads\\CG-Source_Codes\\Lab02_1\\Lab2_6-1\\Lab2_6-1.cpp",
+              "RelativeDocumentMoniker": "Lab2_6-1\\Lab2_6-1.cpp",
+              "ToolTip": "C:\\Users\\YochiBitz\\Downloads\\CG-Source_Codes\\Lab02_1\\Lab2_6-1\\Lab2_6-1.cpp",
+              "RelativeToolTip": "Lab2_6-1\\Lab2_6-1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-03T06:29:31.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Lab2_4.cpp",
+              "DocumentMoniker": "C:\\Users\\YochiBitz\\Downloads\\CG-Source_Codes\\Lab02_1\\Lab2_4\\Lab2_4.cpp",
+              "RelativeDocumentMoniker": "Lab2_4\\Lab2_4.cpp",
+              "ToolTip": "C:\\Users\\YochiBitz\\Downloads\\CG-Source_Codes\\Lab02_1\\Lab2_4\\Lab2_4.cpp",
+              "RelativeToolTip": "Lab2_4\\Lab2_4.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-03T06:12:11.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "Lab2_5.cpp",
-              "DocumentMoniker": "D:\\Coding\\C\u002B\u002B\\CG-Source_Codes\\Lab02_1\\Lab2_5\\Lab2_5.cpp",
+              "DocumentMoniker": "C:\\Users\\YochiBitz\\Downloads\\CG-Source_Codes\\Lab02_1\\Lab2_5\\Lab2_5.cpp",
               "RelativeDocumentMoniker": "Lab2_5\\Lab2_5.cpp",
-              "ToolTip": "D:\\Coding\\C\u002B\u002B\\CG-Source_Codes\\Lab02_1\\Lab2_5\\Lab2_5.cpp",
+              "ToolTip": "C:\\Users\\YochiBitz\\Downloads\\CG-Source_Codes\\Lab02_1\\Lab2_5\\Lab2_5.cpp",
               "RelativeToolTip": "Lab2_5\\Lab2_5.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-03T03:48:21.232Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 7,
               "Title": "Lab02_1.cpp",
-              "DocumentMoniker": "D:\\Coding\\C\u002B\u002B\\CG-Source_Codes\\Lab02_1\\Lab02_1\\Lab02_1.cpp",
+              "DocumentMoniker": "C:\\Users\\YochiBitz\\Downloads\\CG-Source_Codes\\Lab02_1\\Lab02_1\\Lab02_1.cpp",
               "RelativeDocumentMoniker": "Lab02_1\\Lab02_1.cpp",
-              "ToolTip": "D:\\Coding\\C\u002B\u002B\\CG-Source_Codes\\Lab02_1\\Lab02_1\\Lab02_1.cpp",
+              "ToolTip": "C:\\Users\\YochiBitz\\Downloads\\CG-Source_Codes\\Lab02_1\\Lab02_1\\Lab02_1.cpp",
               "RelativeToolTip": "Lab02_1\\Lab02_1.cpp",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAcwDAAAAAiAAAAAAAAAA==",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-02T21:42:45.275Z",
               "EditorCaption": ""

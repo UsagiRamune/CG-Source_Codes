@@ -24,8 +24,14 @@ void RenderScene(void)
 	glColor3ub(255, 255, 0);
 
 	glPushMatrix();
+	glRotatef(fElect1, 0.0f, 1.0f, 0.0f);
+	glTranslatef(90.0f, 0.0f, 0.0f);
+	glutSolidSphere(6.0f, 15, 15);
+	glPopMatrix();
+
+	glPushMatrix();
 	glRotatef(45.0f, 0.0f, 0.0f, 1.0f);
-	glRotatef(fElect1, 0.0f, 1.0f, 1.0f);
+	glRotatef(fElect1, 0.0f, 1.0f, 0.0f);
 	glTranslatef(-70.0f, 0.0f, 0.0f);
 	glutSolidSphere(6.0f, 15, 15);
 	glPopMatrix();
@@ -35,7 +41,7 @@ void RenderScene(void)
 	glRotatef(fElect1, 0.0f, 1.0f, 0.0f);
 	glTranslatef(0.0f, 0.0f, 60.0f);
 	glutSolidSphere(6.0f, 15, 15);
-	glPopMatrix();
+	glPopMatrix();	
 
 	fElect1 += 10.0f;
 	if (fElect1 > 360.0f)

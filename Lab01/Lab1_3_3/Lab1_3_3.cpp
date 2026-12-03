@@ -1,0 +1,38 @@
+#include <Windows.h>
+#include <gl/glut.h>
+
+void SetupRC(void);
+void RenderScene(void);
+
+void main(int argc, char** argv) {
+	glutInit(&argc, argv);
+	glutInitDisplayMode(GLUT_SINGLE | GLUT_RGBA);
+	glutInitWindowPosition(100, 100);
+	glutInitWindowSize(320, 320);
+	glutCreateWindow("GLUT Tutorial");
+	SetupRC();
+	glutDisplayFunc(RenderScene);
+	glutMainLoop();
+}
+
+void RenderScene(void) {
+	glColor3f(1.0f, 1.0f, 0.0f);
+	glPointSize(5.0f);
+	glBegin(GL_TRIANGLES);
+	glVertex2f(0.0f, 0.0f);
+	glVertex2f(25.0f, 25.0f);
+	glVertex2f(50.0f, 0.0f);
+	glVertex2f(-50.0f, 0.0f);
+	glVertex2f(-75.0f, 50.0f);
+	glVertex2f(-25.0f, 0.0f);
+	glEnd();
+	glFlush();
+}
+
+void SetupRC()
+{
+	glClearColor(0.0, 0.0, 1.0, 0.0);
+	glMatrixMode(GL_PROJECTION);
+	glLoadIdentity();
+	glOrtho(-100.0, 100.0, -100.0, 100.0, -100.0, 100.0);
+}
