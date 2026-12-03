@@ -15,9 +15,9 @@ void RenderScene(void)
 	//glRotatef(xRot, 1.0f, 0.0f, 0.0f);    // ลูกศร ขึ้น/ลง
 	//glRotatef(yRot, 0.0f, 1.0f, 0.0f);    // ลูกศร ซ้าย/ขวา
 
-	// วงกลมที่จุดกำเนิด
-	glColor3ub(255, 255, 0);
-	glutSolidSphere(5.0f, 15, 15);
+	//// วงกลมที่จุดกำเนิด
+	//glColor3ub(255, 255, 0);
+	//glutSolidSphere(5.0f, 15, 15);
 
 	glColor3ub(255, 0, 0);
 	glPushMatrix();
@@ -26,7 +26,7 @@ void RenderScene(void)
 	glRotatef(45.0f, 0.0f, 0.0f, 1.0f);
 	glTranslatef(0.0f, 5.0f, -20.0f);
 	//glTranslatef(0.0f, 0.0f, -20.0f);
-	glutWireCube(20.0f);
+	glutSolidCube(40.0f);
 	glPopMatrix();
 
 	glutSwapBuffers();
@@ -38,7 +38,14 @@ void SetupRC()
 	glFrontFace(GL_CCW);
 	glEnable(GL_CULL_FACE);
 
-	glClearColor(1.0f, 1.0f, 1.0f, 1.0f);
+	glEnable(GL_LIGHTING);
+	glEnable(GL_LIGHT0);                     // ไฟดวงที่ 0
+	GLfloat lightPos[] = { 50.0f, 100.0f, 100.0f, 0.0f };   // ไฟส่องจากขวาบนด้านหน้า
+	glLightfv(GL_LIGHT0, GL_POSITION, lightPos);
+	glEnable(GL_COLOR_MATERIAL);             // ให้ glColor ยังใช้ได้ตอนเปิดแสง
+	glEnable(GL_NORMALIZE);
+
+	glClearColor(0.0f, 0.0f, 1.0f, 1.0f);
 }
 
 void SpecialKeys(int key, int x, int y)
