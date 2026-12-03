@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "D:\\Coding\\C\u002B\u002B\\CG-Source_Codes\\Lab02_1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{10851DB7-3A17-4AB5-8F40-69605C8A4DD9}|Lab2_5\\Lab2_5.vcxproj|D:\\Coding\\C\u002B\u002B\\CG-Source_Codes\\Lab02_1\\Lab2_5\\Lab2_5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{10851DB7-3A17-4AB5-8F40-69605C8A4DD9}|Lab2_5\\Lab2_5.vcxproj|solutionrelative:Lab2_5\\Lab2_5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{8D36998F-9288-4D16-9600-F6885695D63E}|Lab02_1\\Lab02_1.vcxproj|D:\\Coding\\C\u002B\u002B\\CG-Source_Codes\\Lab02_1\\Lab02_1\\Lab02_1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{8D36998F-9288-4D16-9600-F6885695D63E}|Lab02_1\\Lab02_1.vcxproj|solutionrelative:Lab02_1\\Lab02_1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10851DB7-3A17-4AB5-8F40-69605C8A4DD9}|Lab2_5\\Lab2_5.vcxproj|D:\\Coding\\C\u002B\u002B\\CG-Source_Codes\\Lab02_1\\Lab2_5\\Lab2_5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10851DB7-3A17-4AB5-8F40-69605C8A4DD9}|Lab2_5\\Lab2_5.vcxproj|solutionrelative:Lab2_5\\Lab2_5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,11 +18,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Lab2_5.cpp",
               "DocumentMoniker": "D:\\Coding\\C\u002B\u002B\\CG-Source_Codes\\Lab02_1\\Lab2_5\\Lab2_5.cpp",
               "RelativeDocumentMoniker": "Lab2_5\\Lab2_5.cpp",
@@ -35,13 +35,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Lab02_1.cpp",
               "DocumentMoniker": "D:\\Coding\\C\u002B\u002B\\CG-Source_Codes\\Lab02_1\\Lab02_1\\Lab02_1.cpp",
               "RelativeDocumentMoniker": "Lab02_1\\Lab02_1.cpp",
               "ToolTip": "D:\\Coding\\C\u002B\u002B\\CG-Source_Codes\\Lab02_1\\Lab02_1\\Lab02_1.cpp",
               "RelativeToolTip": "Lab02_1\\Lab02_1.cpp",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAADYAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAcwDAAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-02T21:42:45.275Z",
               "EditorCaption": ""
