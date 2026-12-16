@@ -66,3 +66,30 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# ===== Visual Studio =====
+.vs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+ipch/
+
+# ไฟล์ฐานข้อมูล IntelliSense (ตัวที่ใหญ่สุด)
+*.VC.db
+*.VC.opendb
+*.sdf
+*.opensdf
+
+# ไฟล์ build log ของ MSBuild
+*.tlog
+*.idb
+*.lastbuildstate
+*.recipe
+*.ipch
+*.iobj
+*.ipdb
+
+# ค่าตั้งส่วนตัวของเครื่อง
+*.user
+*.suo
