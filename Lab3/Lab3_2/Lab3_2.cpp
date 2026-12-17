@@ -104,15 +104,13 @@ void keyInput(unsigned char key, int x, int y)
 		break;
 	case 'Z':
 		Zangle -= 5.0;
-
-	if (Zangle < 0.0) Zangle += 360.0;
+		if (Zangle < 0.0) Zangle += 360.0;
 		glutPostRedisplay();
 		break;
 	default:
 		break;
 	}
 }
-
 void specialKeyInput(int key, int x, int y)
 {
 	if (key == GLUT_KEY_LEFT) if (p > 3) p -= 1;
